@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doğum Günün Kutlu Olsun Ağa Ebulfez! 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-ring">
+                <div class="ring-segment"></div>
+                <div class="ring-segment"></div>
+                <div class="ring-segment"></div>
+            </div>
+            <p class="loader-text">Hazırlanıyor…</p>
+            <p class="loader-subtext">Ağa Ebulfez için özel bir sürpriz</p>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+        <div class="loader-particles" id="loaderParticles"></div>
+    </div>
+
+    <!-- MUSIC TOGGLE -->
+    <button id="musicToggle" class="music-toggle" title="Müzik Aç/Kapat">
+        <span class="music-icon">🎵</span>
+        <span class="music-bars">
+            <span></span><span></span><span></span><span></span>
+        </span>
+    </button>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="section hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-badge">🎂 Özel Gün 🎂</div>
+            <h1 class="hero-title">
+                <span class="title-line">Doğum Günün</span>
+                <span class="title-line accent">Kutlu Olsun</span>
+                <span class="title-line name-line">Ağa Ebulfez!</span>
+            </h1>
+            <div class="hero-sparkle-divider">
+                <span>✦</span><span>✦</span><span>✦</span>
+            </div>
+            <p class="hero-subtitle">Bu gün senin için çok özel...</p>
+            <a href="#message" class="hero-cta">
+                <span>Sürprizi Keşfet</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+        </div>
+        <div class="floating-elements">
+            <div class="balloon balloon-1">🎈</div>
+            <div class="balloon balloon-2">🎈</div>
+            <div class="balloon balloon-3">🎈</div>
+            <div class="balloon balloon-4">🎈</div>
+            <div class="balloon balloon-5">🎈</div>
+            <div class="balloon balloon-6">🎉</div>
+            <div class="balloon balloon-7">🎊</div>
+            <div class="balloon balloon-8">⭐</div>
+        </div>
+    </section>
+
+    <!-- PERSONAL MESSAGE -->
+    <section id="message" class="section message-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">💌</span>
+                <h2>Sana Özel Mesaj</h2>
+            </div>
+            <div class="message-card glass-card">
+                <div class="card-glow"></div>
+                <div class="quote-mark">"</div>
+                <p id="typewriterText" class="message-text"></p>
+                <div class="quote-mark bottom">"</div>
+                <div class="message-signature">
+                    <span class="heart-beat">❤️</span>
+                    <span>Sevgiyle, senin için...</span>
+                </div>
+            </div>
+        </div>
+        <div class="message-particles" id="messageParticles"></div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📸</span>
+                <h2>Anılar Galerisi</h2>
+                <p class="section-desc">Birlikte geçirdiğimiz güzel anılar</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-caption="Güzel Anılar 🌟">
+                    <div class="gallery-placeholder">
+                        <span class="placeholder-icon">📷</span>
+                        <span class="placeholder-text">Anı 1</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Unutulmaz Anlar ✨">
+                    <div class="gallery-placeholder">
+                        <span class="placeholder-icon">📷</span>
+                        <span class="placeholder-text">Anı 2</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Harika Günler 🎉">
+                    <div class="gallery-placeholder">
+                        <span class="placeholder-icon">📷</span>
+                        <span class="placeholder-text">Anı 3</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Birlikte 💫">
+                    <div class="gallery-placeholder">
+                        <span class="placeholder-icon">📷</span>
+                        <span class="placeholder-text">Anı 4</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Neşeli Anlar 🥳">
+                    <div class="gallery-placeholder">
+                        <span class="placeholder-icon">📷</span>
+                        <span class="placeholder-text">Anı 5</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Değerli Zamanlar 💖">
+                    <div class="gallery-placeholder">
+                        <span class="placeholder-icon">📷</span>
+                        <span class="placeholder-text">Anı 6</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox">
+            <button class="lightbox-close">&times;</button>
+            <div class="lightbox-content">
+                <div class="lightbox-placeholder">
+                    <span>📷</span>
+                </div>
+            </div>
+            <p class="lightbox-caption"></p>
+        </div>
+    </section>
+
+    <!-- SPECIAL EFFECTS / SURPRISE SECTION -->
+    <section id="surprise" class="section surprise-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🎆</span>
+                <h2>Sürpriz Köşesi</h2>
+            </div>
+            <div class="surprise-content">
+                <div class="fireworks-container" id="fireworksCanvas"></div>
+                <div class="surprise-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="gift-icon" id="giftIcon">🎁</div>
+                    <h3>Sana özel bir sürpriz hazırladık!</h3>
+                    <p>Butona bas ve sürprizi aç</p>
+                    <button id="surpriseBtn" class="surprise-btn">
+                        <span class="btn-text">Sürprizi Aç 🎁</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                    <div id="surpriseReveal" class="surprise-reveal hidden">
+                        <div class="reveal-text">
+                            <span class="reveal-emoji">🎂🎉🥳</span>
+                            <h3>Ağa Ebulfez!</h3>
+                            <p>Bu dünyada senin gibi birini tanımak büyük bir şans. Yeni yaşın sana sağlık, mutluluk ve başarı getirsin!</p>
+                            <span class="reveal-emoji">🎈🎊💫</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Birthday Button -->
+            <div class="birthday-btn-wrapper">
+                <button id="birthdayBtn" class="birthday-btn">
+                    <span>İyi ki doğdun! 🎂</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section id="countdown" class="section countdown-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">⏳</span>
+                <h2>Doğum Gününe Geri Sayım</h2>
+            </div>
+            <div class="countdown-grid">
+                <div class="countdown-item glass-card">
+                    <span id="countDays" class="countdown-number">00</span>
+                    <span class="countdown-label">Gün</span>
+                </div>
+                <div class="countdown-item glass-card">
+                    <span id="countHours" class="countdown-number">00</span>
+                    <span class="countdown-label">Saat</span>
+                </div>
+                <div class="countdown-item glass-card">
+                    <span id="countMinutes" class="countdown-number">00</span>
+                    <span class="countdown-label">Dakika</span>
+                </div>
+                <div class="countdown-item glass-card">
+                    <span id="countSeconds" class="countdown-number">00</span>
+                    <span class="countdown-label">Saniye</span>
+                </div>
+            </div>
+            <p class="countdown-note">🎂 Doğum gününüz geçtiyse, bir sonraki doğum gününe kadar geri sayım gösterilir</p>
+        </div>
+    </section>
+
+    <!-- FINAL MESSAGE -->
+    <section id="final" class="section final-section">
+        <canvas id="finalCanvas"></canvas>
+        <div class="container">
+            <div class="final-content">
+                <div class="final-hearts">
+                    <span>❤️</span><span>❤️</span><span>❤️</span>
+                </div>
+                <h2 class="final-title">İyi ki Varsın</h2>
+                <h2 class="final-name">Ağa Ebulfez ❤️</h2>
+                <div class="final-divider">
+                    <span>✦ ✦ ✦</span>
+                </div>
+                <p class="final-message">
+                    Bu özel günde sana en içten dileklerimizi sunuyoruz.
+                    Hayatın her anı güzelliklerle dolsun.
+                    Nice mutlu yıllara! 🥂
+                </p>
+                <div class="final-cake">🎂</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Sevgiyle hazırlandı ❤️ Ağa Ebulfez için</p>
+    </footer>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
